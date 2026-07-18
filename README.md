@@ -18,7 +18,7 @@
 
 <img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif">
 
-Sou graduando em **Sistemas de Informação pela UESB** e Técnico em **Informática pelo IFBA**.
+Sou graduando em **Sistemas de Informação pela UESB** e **Técnico em Informática pelo IFBA**.
 
 Tenho interesse em desenvolvimento **Back-End** e **Banco de Dados** buscando constantemente evoluir minhas habilidades através de estudos, projetos e desafios práticos.
 
