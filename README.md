@@ -71,7 +71,7 @@ Atualmente estou focado em fortalecer meus conhecimentos em desenvolvimento de s
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eulicioneto&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eulicioneto&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=bf91f3&area=true"/>
 
 </div>
 
