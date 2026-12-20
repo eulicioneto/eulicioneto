@@ -67,13 +67,11 @@ Atualmente estou focado em fortalecer meus conhecimentos em desenvolvimento de s
 
 ---
 
-## 📈 Atividade
+## 💻 Projetos em Destaque
 
-<div align="center">
-
-<img src="https://ghchart.rshah.org/2563EB/eulicioneto" alt="Gráfico de Contribuições de Eulício Neto" />
-
-</div>
+- 🏓 **[Pong em C++](https://github.com/eulicioneto/Jogo-Pong-com-Raylib)** — Recriação do clássico Pong usando C++ e Raylib para estudo de game loop, delta time e colisões.
+- 🎮 **[Dodge Game em C++](https://github.com/eulicioneto/Jogo-de-Sobreviv-ncia-Desvio)** — Jogo 2D com sprite sheet animado, hitbox ajustada e sistema de recorde.
+- 🧠 **[Sistema de Gerenciamento de Usuários (Java + Firebird)](https://github.com/eulicioneto/NOME-DO-REPO)** — Desenvolvimento de um sistema CRUD, utilizando Java e Firebird através de JDBC.
 
 ---
 
